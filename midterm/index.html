@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NeoCraft Market — online marketplace for custom gadgets, indie brands, handmade crafts, and digital assets">
+  <title>NeoCraft Market — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="NeoCraft Market logo"><span>Neo<b>Craft</b></span></a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="admin.html">Admin</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="checkout.html" class="btn btn-outline btn-sm cart-link">Cart<span class="cart-count" id="cartCount">0</span></a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle Theme"><span class="theme-icon"></span></button>
+        <span class="user-chip"><img class="chip-avatar" id="navAvatar" src="images/avatar.jpg" alt="Avatar"><span id="userName">Guest</span></span>
+        <a href="login.html" class="btn btn-sm" id="logoutBtn">Logout</a>
+        <button class="icon-btn burger" id="burgerBtn" type="button" aria-label="Open Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO + BENTO GRID ============ -->
+    <section class="hero">
+      <div class="container bento">
+
+        <div class="glass hero-main span-2 row-2">
+          <span class="badge">Next-Gen Creator Marketplace</span>
+          <h1>Discover <span class="gradient-text">Unique</span> Crafts & Digital Goods</h1>
+          <p class="muted">NeoCraft Market — custom gadgets, indie streetwear brands, handmade items, and digital assets. A modern platform connecting independent creators with buyers worldwide.</p>
+          <div>
+            <a href="catalog.html" class="btn">Get Started →</a>
+            <a href="about.html" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+
+        <div class="glass stat">
+          <strong>1,200+</strong>
+          <span class="muted">Products</span>
+        </div>
+        <div class="glass stat">
+          <strong>85</strong>
+          <span class="muted">Indie Sellers</span>
+        </div>
+        <div class="glass stat">
+          <strong>4.8 ★</strong>
+          <span class="muted">Average Rating</span>
+        </div>
+        <div class="glass stat">
+          <strong>24/7</strong>
+          <span class="muted">Support Service</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Why <span class="gradient-text">NeoCraft</span>?</h2>
+        <div class="bento">
+          <article class="glass feature">
+            <img class="feature-img" src="images/features/feature-1.jpg" alt="Feature 1">
+            <h3>Custom & Handmade</h3>
+            <p class="muted">Every item is crafted with passion by independent creators.</p>
+          </article>
+          <article class="glass feature">
+            <img class="feature-img" src="images/features/feature-2.jpg" alt="Feature 2">
+            <h3>Digital Assets</h3>
+            <p class="muted">Templates, fonts, UI kits, and 3D models ready for instant download.</p>
+          </article>
+          <article class="glass feature">
+            <img class="feature-img" src="images/features/feature-3.jpg" alt="Feature 3">
+            <h3>Secure Checkout</h3>
+            <p class="muted">Protected user data and real-time order status tracking.</p>
+          </article>
+          <article class="glass feature">
+            <img class="feature-img" src="images/features/feature-4.jpg" alt="Feature 4">
+            <h3>Verified Reviews</h3>
+            <p class="muted">Authentic ratings and feedback from real buyers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORIES ============ -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Categories</h2>
+        <div class="bento">
+          <a href="catalog.html?category=Gadgets" class="glass cat-tile">
+            <img class="feature-img" src="images/categories/category-1.jpg" alt="Gadgets"><h3>Gadgets</h3><p class="muted">Custom Tech & Gear</p>
+          </a>
+          <a href="catalog.html?category=Handmade" class="glass cat-tile">
+            <img class="feature-img" src="images/categories/category-2.jpg" alt="Handmade"><h3>Handmade</h3><p class="muted">Artisan Crafted</p>
+          </a>
+          <a href="catalog.html?category=Indie Brands" class="glass cat-tile">
+            <img class="feature-img" src="images/categories/category-3.jpg" alt="Indie Brands"><h3>Indie Brands</h3><p class="muted">Independent Designers</p>
+          </a>
+          <a href="catalog.html?category=Digital" class="glass cat-tile">
+            <img class="feature-img" src="images/categories/category-4.jpg" alt="Digital"><h3>Digital</h3><p class="muted">Files & Templates</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POPULAR PRODUCTS ============ -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Featured <span class="gradient-text">Products</span></h2>
+        <div class="grid-cards">
+          <article class="glass product-card">
+            <div class="product-img"><img src="images/products/product-1.jpg" alt="Product 1"></div>
+            <div class="product-body">
+              <span class="tag">Gadgets</span>
+              <h3>Custom Mechanical Keyboard</h3>
+              <div class="stars">★★★★★</div>
+              <div class="price">$89</div>
+              <a href="details.html?id=1" class="btn btn-sm">View Details</a>
+            </div>
+          </article>
+          <article class="glass product-card">
+            <div class="product-img"><img src="images/products/product-2.jpg" alt="Product 2"></div>
+            <div class="product-body">
+              <span class="tag">Handmade</span>
+              <h3>Handmade Soy Candle Set</h3>
+              <div class="stars">★★★★☆</div>
+              <div class="price">$24</div>
+              <a href="details.html?id=2" class="btn btn-sm">View Details</a>
+            </div>
+          </article>
+          <article class="glass product-card">
+            <div class="product-img"><img src="images/products/product-3.jpg" alt="Product 3"></div>
+            <div class="product-body">
+              <span class="tag">Indie Brands</span>
+              <h3>Neon Streetwear Hoodie</h3>
+              <div class="stars">★★★★★</div>
+              <div class="price">$55</div>
+              <a href="details.html?id=3" class="btn btn-sm">View Details</a>
+            </div>
+          </article>
+          <article class="glass product-card">
+            <div class="product-img"><img src="images/products/product-4.jpg" alt="Product 4"></div>
+            <div class="product-body">
+              <span class="tag">Digital</span>
+              <h3>Pixel Art Asset Pack</h3>
+              <div class="stars">★★★★☆</div>
+              <div class="price">$12</div>
+              <a href="details.html?id=4" class="btn btn-sm">View Details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CALL TO ACTION ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="glass center-text">
+          <h2 class="section-title">Want to Become a Creator?</h2>
+          <p class="muted cta-text">Create an account and start selling your custom products on NeoCraft Market today.</p>
+          <a href="register.html" class="btn">Create Account</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="about.html">Contact</a>
+        <a href="about.html">Privacy</a>
+        <a href="about.html">Terms</a>
+      </div>
+      <div class="footer-social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Telegram</a>
+      </div>
+      <p class="muted">© 2026 NeoCraft Market — Student Project</p>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

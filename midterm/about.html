@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — NeoCraft Market</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="NeoCraft Market logo"><span>Neo<b>Craft</b></span></a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="admin.html">Admin</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="checkout.html" class="btn btn-outline btn-sm cart-link">Cart<span class="cart-count" id="cartCount">0</span></a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle Theme"><span class="theme-icon"></span></button>
+        <span class="user-chip"><img class="chip-avatar" id="navAvatar" src="images/avatar.jpg" alt="Avatar"><span id="userName">Guest</span></span>
+        <a href="login.html" class="btn btn-sm" id="logoutBtn">Logout</a>
+        <button class="icon-btn burger" id="burgerBtn" type="button" aria-label="Open Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container stack">
+        <div class="glass">
+          <h1 class="section-title">About <span class="gradient-text">NeoCraft Market</span></h1>
+          <p class="muted">NeoCraft Market is a modern online marketplace for custom gadgets, indie brands, handmade crafts, and digital assets. We connect independent creators and buyers on one seamless platform.</p>
+        </div>
+        <h2 class="section-title">Project Team</h2>
+        <div class="bento">
+          <div class="glass center-text">
+            <div class="avatar"><img src="images/avatar.jpg" alt="Margulan"></div>
+            <h3>Margulan</h3>
+            <p class="muted">Authentication, UI/UX Design & User Profile</p>
+          </div>
+          <div class="glass center-text">
+            <div class="avatar"><img src="images/avatar.jpg" alt="Ramazan"></div>
+            <h3>Ramazan</h3>
+            <p class="muted">Catalog, Search & Filtering, Product Details</p>
+          </div>
+          <div class="glass center-text">
+            <div class="avatar"><img src="images/avatar.jpg" alt="Almas"></div>
+            <h3>Almas</h3>
+            <p class="muted">Shopping Cart, Checkout & Admin CRUD</p>
+          </div>
+          <div class="glass center-text">
+            <div class="avatar"><img src="images/logo.png" alt="NeoCraft"></div>
+            <h3>NeoCraft Market</h3>
+            <p class="muted">Bento Grid & Glassmorphism UI</p>
+          </div>
+        </div>
+        <div class="glass">
+          <h2 class="section-title">Contact, Privacy & Terms</h2>
+          <p class="muted">Email: support@neocraft.kz &nbsp;|&nbsp; Telegram: @neocraft_market</p>
+          <p class="muted">Privacy: User data is never shared with third parties. Terms: Standard marketplace buyer protection policies apply to all orders.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="about.html">Contact</a>
+        <a href="about.html">Privacy</a>
+        <a href="about.html">Terms</a>
+      </div>
+      <div class="footer-social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Telegram</a>
+      </div>
+      <p class="muted">© 2026 NeoCraft Market — Student Project</p>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

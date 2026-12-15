@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — NeoCraft Market</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="NeoCraft Market logo"><span>Neo<b>Craft</b></span></a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="admin.html">Admin</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="checkout.html" class="btn btn-outline btn-sm cart-link">Cart<span class="cart-count" id="cartCount">0</span></a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle Theme"><span class="theme-icon"></span></button>
+        <span class="user-chip"><img class="chip-avatar" id="navAvatar" src="images/avatar.jpg" alt="Avatar"><span id="userName">Guest</span></span>
+        <a href="login.html" class="btn btn-sm" id="logoutBtn">Logout</a>
+        <button class="icon-btn burger" id="burgerBtn" type="button" aria-label="Open Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <form id="loginForm" class="glass form-card" novalidate>
+          <h1 class="section-title center-text">Welcome <span class="gradient-text">Back</span></h1>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="student@email.com" autocomplete="email">
+            <span class="error-msg"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="••••••••" autocomplete="current-password">
+            <span class="error-msg"></span>
+          </div>
+
+          <button type="submit" class="btn btn-block">Login</button>
+
+          <p class="form-footer"><a href="#" id="forgotLink">Forgot password?</a></p>
+          <p class="form-footer">Don't have an account? <a href="register.html">Register</a></p>
+          <p class="form-footer muted">Demo: student@email.com / 123456 &nbsp;|&nbsp; admin@neocraft.kz / admin123</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="about.html">Contact</a>
+        <a href="about.html">Privacy</a>
+        <a href="about.html">Terms</a>
+      </div>
+      <div class="footer-social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Telegram</a>
+      </div>
+      <p class="muted">© 2026 NeoCraft Market — Student Project</p>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

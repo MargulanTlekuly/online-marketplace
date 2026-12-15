@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — NeoCraft Market</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="NeoCraft Market logo"><span>Neo<b>Craft</b></span></a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="catalog.html" class="active">Catalog</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="admin.html">Admin</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="checkout.html" class="btn btn-outline btn-sm cart-link">Cart<span class="cart-count" id="cartCount">0</span></a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle Theme"><span class="theme-icon"></span></button>
+        <span class="user-chip"><img class="chip-avatar" id="navAvatar" src="images/avatar.jpg" alt="Avatar"><span id="userName">Guest</span></span>
+        <a href="login.html" class="btn btn-sm" id="logoutBtn">Logout</a>
+        <button class="icon-btn burger" id="burgerBtn" type="button" aria-label="Open Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container stack" id="detailsBox">
+        <div><a href="catalog.html" class="btn btn-outline btn-sm">← Back to Catalog</a></div>
+
+        <div class="glass details-grid">
+          <img id="detailsImg" class="details-img" src="images/products/product-1.jpg" alt="Product">
+          <div>
+            <span class="tag" id="detailsCategory"></span>
+            <h1 id="detailsName"></h1>
+            <div class="stars" id="detailsStars"></div>
+            <p class="muted" id="detailsDesc"></p>
+            <h3>Key Features</h3>
+            <ul class="feature-list" id="detailsFeatures"></ul>
+            <div class="price big" id="detailsPrice"></div>
+            <p class="muted" id="detailsStock"></p>
+            <div class="form-group">
+              <label for="detailsQty">Quantity</label>
+              <input type="number" id="detailsQty" value="1" min="1">
+              <span class="error-msg"></span>
+            </div>
+            <div class="actions">
+              <button type="button" class="btn" id="addCartBtn">Add to Cart</button>
+              <button type="button" class="btn btn-outline" id="buyNowBtn">Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass">
+          <h2 class="section-title">Customer Reviews</h2>
+          <div id="reviewsList"></div>
+          <form id="reviewForm" novalidate>
+            <div class="form-group">
+              <label for="reviewRating">Your Rating</label>
+              <select id="reviewRating">
+                <option value="">Select Rating</option>
+                <option value="5">5 — Excellent</option>
+                <option value="4">4 — Good</option>
+                <option value="3">3 — Average</option>
+                <option value="2">2 — Poor</option>
+                <option value="1">1 — Terrible</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="reviewText">Your Review</label>
+              <textarea id="reviewText" rows="3" placeholder="At least 10 characters"></textarea>
+              <span class="error-msg"></span>
+            </div>
+            <button type="submit" class="btn">Submit Review</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="about.html">Contact</a>
+        <a href="about.html">Privacy</a>
+        <a href="about.html">Terms</a>
+      </div>
+      <div class="footer-social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Telegram</a>
+      </div>
+      <p class="muted">© 2026 NeoCraft Market — Student Project</p>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
